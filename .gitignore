@@ -10,3 +10,6 @@ EQVIO_output*
 !*.yaml
 data/euroc/*
 **.pyc
+data*
+build*
+external/*

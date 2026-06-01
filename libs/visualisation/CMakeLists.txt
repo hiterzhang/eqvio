@@ -25,7 +25,8 @@ target_include_directories(eqviolib_visualisation
 )
 
 target_link_libraries(eqviolib_visualisation
-    ${GLUT_LIBRARY}
+    PUBLIC
+    ${GLUT_LIBRARIES}
     ${OPENGL_LIBRARIES}
-    ${CMAKE_THREAD_LIBS_INIT}
+    Threads::Threads
 )

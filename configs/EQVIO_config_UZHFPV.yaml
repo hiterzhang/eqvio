@@ -17,6 +17,15 @@ GIFT:
 eqf:
   initialValue:
     sceneDepth: 8.891397050194614
+    cameraOffset:
+    - xw
+    - -0.04844625116694773
+    - -0.08142350220051031
+    - 0.003102425417307478
+    - 0.7021240268103595
+    - -0.006484783602096129
+    - 0.013217864997878212
+    - 0.7017528002920512
   initialVariance:
     attitude: 0.10282752317467045
     biasAcc: 1.2232071190499316
@@ -24,6 +33,7 @@ eqf:
     cameraAttitude: 1.727825980507864e-07
     cameraPosition: 3.349654391578276e-07
     point: 100.0
+    pointDepth: -1.0
     position: 0.00011220184543019634
     velocity: 3.6517412725483775e-06
   measurementNoise:
@@ -44,11 +54,13 @@ eqf:
     coordinateChoice: InvDepth
     fastRiccati: true
     useDiscreteInnovationLift: false
+    useDiscreteStateMatrix: false
     useDiscreteVelocityLift: true
     useEquivariantOutput: true
     useFeaturePredictions: false
     useInnovationLift: true
     useMedianDepth: false
+    removeLostLandmarks: true
   velocityNoise:
     acc: 3.262345818455677e-05
     accBias: 0.0063404671195099425
